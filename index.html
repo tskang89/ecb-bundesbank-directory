@@ -169,9 +169,10 @@ footer .wrap{padding-block:16px 32px;font-size:12px;color:var(--muted);border-to
 <section data-view="ecb" class="ecb">
   <div class="intro">
     <h2>European Central Bank</h2>
-    <span class="asof">관리자 명단 2026-10-01 기준 · 집행이사 업무분장 2026-06 기준</span>
+    <span class="asof">관리자 명단 2026-12-01 기준 · 집행이사 업무분장 2026-06 기준</span>
   </div>
   <div class="quick" id="ecb-quick" aria-label="ECB 대표 전화"></div>
+  <div class="callout"><span><b>집행이사 교체 예정</b> 2026-12-16 유럽이사회 임명 결정 기준.</span><span>총재: Christine Lagarde 2027-02-07 퇴임 → Pablo Hernández de Cos 2027-02-08 취임</span><span>Isabel Schnabel 후임: Laurence Boone 2027-01-04 취임</span><span>Philip R. Lane 후임(2027-05-31 임기 만료): Markus Brunnermeier 2027-06-01 취임</span><span>ECB 업무분장표는 2026-06판이 최신이므로 아래는 현 이사 기준입니다.</span></div>
   <h3 class="band">집행이사회 (Executive Board) · 담당 부서</h3>
   <div class="board" id="ecb-board"></div>
   <h3 class="band">은행감독 (ECB Banking Supervision / SSM)</h3>
@@ -182,10 +183,10 @@ footer .wrap{padding-block:16px 32px;font-size:12px;color:var(--muted);border-to
 <section data-view="bbk" class="bbk">
   <div class="intro">
     <h2>Deutsche Bundesbank</h2>
-    <span class="asof">이사회 담당분야 2026-11 기준 · 부서장 2026-08-01 조직도 기준</span>
+    <span class="asof">이사회 담당분야·부서장 2026-11-17 조직도 기준</span>
   </div>
   <div class="quick" id="bbk-quick" aria-label="Bundesbank 대표 전화"></div>
-  <div class="callout"><span><b>이사 교체</b> Burkhard Balz 이사(제3국) 후임으로 Dr. Philipp Nimmermann이 2026년 11월 취임. 2026-08-01 조직도에는 아직 Balz로 표기되어 있음.</span></div>
+  <div class="callout"><span><b>담당 재편</b> Burkhard Balz 이사 후임으로 Dr. Philipp Nimmermann이 2026년 11월 취임하면서 이사별 담당 번호(Dezernat III~VI)가 바뀌었습니다. 2026-11-17 조직도에 반영된 내용입니다.</span></div>
   <h3 class="band">이사회 (Vorstand) · 담당 중앙부서</h3>
   <div class="board" id="bbk-board"></div>
   <h3 class="band">지역본부 (Hauptverwaltungen) 9곳</h3>
@@ -195,7 +196,7 @@ footer .wrap{padding-block:16px 32px;font-size:12px;color:var(--muted);border-to
 <section data-view="bok" class="bok">
   <div class="intro">
     <h2>한국은행 관련 담당자</h2>
-    <span class="asof">2026-11-18 수집</span>
+    <span class="asof">2026-12-30 확인</span>
   </div>
   <p class="lead">한국은행 국외사무소, 그리고 ECB·Bundesbank에서 한국은행과의 협력 또는 한국계 금융기관 업무를 맡는 부서입니다. 양 기관은 "한국 담당자"를 따로 공개하지 않으므로, Bundesbank 도쿄 대표부처럼 한국을 명시적으로 담당하는 곳 외에는 소관 업무 기준으로 정리했습니다.</p>
   <h3 class="band">한국은행 유럽 사무소</h3>
@@ -223,15 +224,15 @@ footer .wrap{padding-block:16px 32px;font-size:12px;color:var(--muted);border-to
 
 <div class="sources" id="sources"></div>
 </div></main>
-<footer><div class="wrap">2026-11-18 수집. 공개 웹페이지와 PDF에서 옮긴 자료로, 인사 이동이 잦으므로 연락 전 원문을 확인하십시오. 부서 하위 조직의 책임자 배치는 조직도 PDF 텍스트를 순서대로 대응시킨 것이며, 대응이 불명확한 경우 이름만 나열했습니다.</div></footer>
+<footer><div class="wrap">2026-12-30 확인. 공개 웹페이지와 PDF에서 옮긴 자료로, 인사 이동이 잦으므로 연락 전 원문을 확인하십시오. "—"는 원문에 책임자가 적혀 있지 않은 자리, "N.N."은 원문에 공석으로 표시된 자리입니다.</div></footer>
 
 <script>
 // ---------- DATA ----------
 // unit: {n:name, ko, t:title-of-head, h:head, d:[deputies], s:[[subunit, head, deputy]], note}
 const ECB_BOARD = [
- {name:"Christine Lagarde", role:"총재 (President)", term:"2019-11-01 ~ 2027-10-31", units:[
+ {name:"Christine Lagarde", role:"총재 (President)", term:"2019-11-01 ~ 2027-02-07 (조기 퇴임, 후임 Pablo Hernández de Cos)", units:[
   {n:"Chief Services Office", ko:"최고서비스책임자 (총재 경유 보고)", t:"CSO", h:"Myriam Moufakkir", note:"인사·IT·총무 부서를 총괄 (아래 'Chief Services Officer' 참조)"},
-  {n:"DG Secretariat", ko:"사무국", t:"DG", h:"Petra Senkovic", s:[["Secretariat Division","Nicolas Gauthier"],["Information Governance Division","Evangelia Kargianioti"],["Knowledge Solutions Section","Sylvie Beausuroy"]]},
+  {n:"DG Secretariat", ko:"사무국", t:"DG", h:"Boris Kisselevsky", s:[["Secretariat Division","Nicolas Gauthier"],["Information Governance Division","Evangelia Kargianioti"],["Information Governance Policies","Laura Rodewald"],["Knowledge Solutions Section","Sylvie Beausuroy"]]},
   {n:"Compliance and Governance Office", ko:"준법·지배구조실", t:"CCGO", h:"Roman Schremser", s:[["Compliance and Governance Division","Marguerite-Louise Karydi"]]},
   {n:"DG Communications", ko:"커뮤니케이션국", t:"DG", h:"Wolfgang Proissl", d:["Thierry Bracke","Conny Lotze"], s:[
    ["Newsroom Division","Paul Gordon","Uta Harnischfeger, Eszter Miltényi-Torstensson"],
@@ -264,7 +265,7 @@ const ECB_BOARD = [
    ["Risk Strategy Division","Elke Heinle","Vesela Ivanova"],
    ["Operational Risk & Business Continuity","Andreas Burgstaller"]]}
  ]},
- {name:"Philip R. Lane", role:"집행이사 · 수석이코노미스트", term:"2019-06-01 ~ 2027-05-31", units:[
+ {name:"Philip R. Lane", role:"집행이사 · 수석이코노미스트", term:"2019-06-01 ~ 2027-05-31 (후임 Markus Brunnermeier)", units:[
   {n:"DG Economics", ko:"경제국", t:"DG", h:"Oscar Arce", d:["Christiane Nickel","Philipp Hartmann"], s:[
    ["Forecasting and Policy Modelling Division","Matteo Ciccarelli","Marta Banbura"],
    ["Business Cycle Analysis Division","Beatrice Pierluigi","Thomas Warmedinger"],
@@ -272,21 +273,22 @@ const ECB_BOARD = [
    ["Fiscal Policies Division","Nadine Leiner-Killinger"],
    ["Fiscal Analysis Section","Vilém Valenta"],
    ["Fiscal Surveillance Section","Philipp Rother"],
-   ["Supply Side, Labour & Surveillance Division","David Sondermann"],
+   ["Supply Side, Labour & Surveillance Division","David Sondermann","Agostino Consolo"],
    ["Prices & Costs Division","Sarah Holton","Elena Bobeica"]]},
-  {n:"DG Monetary Policy", ko:"통화정책국", t:"DG", h:"Roland Straub", s:[
-   ["Capital Markets/Financial Structure Division","Simone Manganelli","Carlo Altavilla, Ursel Baumann"],
-   ["Monetary Analysis Division / Money, Credit & Financial Accounts Section","Sujit Kapadia, Miguel Boucinha"],
+  {n:"DG Monetary Policy", ko:"통화정책국", t:"DG", h:"Roland Straub", d:["Carlo Altavilla"], s:[
+   ["Capital Markets/Financial Structure Division","Simone Manganelli","Ursel Baumann"],
+   ["Monetary Analysis Division",""],
+   ["Money, Credit & Financial Accounts Section","Miguel Boucinha"],
    ["Bank Lending Conditions Section","Lorenzo Burlon"],
-   ["Monetary Policy Strategy – Policy Assessment Section","Fabian Eser"],
-   ["Monetary Policy Strategy – Strategy Issues Section","Claus Brand"]],
-   note:"Monetary Analysis·Strategy 부서장 배치는 원문 표에서 불명확"},
+   ["Monetary Policy Strategy Division","Sujit Kapadia"],
+   ["Policy Assessment Section","Fabian Eser"],
+   ["Strategy Issues Section","Claus Brand"]]},
   {n:"Budgeting & Controlling Division", ko:"예산·통제 (Corporate Services/Finance 소속)", t:"Head", h:"Nora Panyik", d:["Dominika Ryzner"]}
  ]},
- {name:"Isabel Schnabel", role:"집행이사", term:"2020-01-01 ~ 2027-12-31", units:[
-  {n:"DG Market Operations", ko:"시장운영국", t:"DG", h:"Imène Rahmouni-Rousseau", d:["Isabel von Köppen-Mertes"], s:[
+ {name:"Isabel Schnabel", role:"집행이사", term:"2020-01-01 ~ (후임 Laurence Boone 2027-01-04 취임)", units:[
+  {n:"DG Market Operations", ko:"시장운영국", t:"DG", h:"Imène Rahmouni-Rousseau", d:["Isabel von Köppen-Mertes","Tobias Linzert"], s:[
    ["Financial Operations Services Division","M. Isabel Lopes Soares","Françoise Jaulin"],
-   ["Cross Market Analysis & Intelligence","Tobias Linzert","Lia Vaz Cruz"],
+   ["Cross Market Analysis & Intelligence","","Lia Vaz Cruz"],
    ["Liquidity & Investments","Emily Witt"],
    ["Domestic Markets Section","Angelika Lagerblom"],
    ["International Markets Section","Lieven Hermans"],
@@ -301,7 +303,7 @@ const ECB_BOARD = [
    ["Financial Research Division","Marie Hoerova"],
    ["Financial Intermediation Research Section","Kalin Nikolov"],
    ["Financial Markets Research Section","Angela Maddaloni"]]},
-  {n:"DG Statistics", ko:"통계국 (DG = Chief Data Officer)", t:"DG", h:"Claudia Mann", d:["Caroline Willeke","Remigio Echeverria"], s:[
+  {n:"DG Statistics", ko:"통계국 (DG = Chief Data Officer)", t:"DG", h:"Claudia Mann", d:["Caroline Willeke","Remigio Echeverria","Frank Mayerlen"], s:[
    ["Analytical Credit & Master Data Division","Alessandro Bonara"],
    ["Analytical Credit Data Section","Riccardo Bonci"],
    ["Master- & Meta Data Section","Violetta Damia"],
@@ -318,23 +320,26 @@ const ECB_BOARD = [
    ["External Statistics Section","Jorge Diz Dias"],
    ["Statistical Applications & Tools Division","Sébastien Pérez-Duarte"],
    ["Statistical Applications Section","Juan Alberto Sanchez"],
-   ["Integrated Reporting Framework","Frank Mayerlen"]]}
+   ["Statistical Tools Section","Ana Garcia Padrão"],
+   ["ECB Data Office",""],
+   ["Integrated Reporting Framework",""]]}
  ]},
  {name:"Frank Elderson", role:"집행이사 · 감독이사회 부의장", term:"2020-12-15 ~ 2028-12-14", units:[
   {n:"ECB Banking Supervision (부의장 자격)", ko:"감독 DG 6곳 + Supervisory Strategy & Risk", t:"Vice-Chair", h:"Frank Elderson", note:"아래 '은행감독' 구역 참조"},
-  {n:"DG Legal Services", ko:"법무국", t:"DG", h:"Chiara Zilioli", d:["Christian Kroppenstedt"], s:[
+  {n:"DG Legal Services", ko:"법무국", t:"DG", h:"Petra Senkovic", d:["Christian Kroppenstedt","Otto Heinz"], s:[
    ["Institutional Law Division","Georg Gruber"],
    ["Banknotes, Procurement, Accounting Law","Martin Benisch"],
    ["Governance & Civil Service Law Section","Fabian von Lindeiner"],
-   ["Financial Law Division","Otto Heinz"],
+   ["Financial Law Division",""],
    ["Market Infrastructure Law Section","Bram van der Eem"],
    ["Market Operations Law Section","Kestutis Laurinavicius"],
    ["Legislation Division","Peter Pfeifhofer"],
    ["Legal Revision Supervision Section","Tatyana Filipova"],
-   ["Legal Revision Central Banking Section","Eleni Koupepidou"],
-   ["Supervisory Law Division – Banking Law","Klaus Lackhoff"],
-   ["Supervisory Law Division – SSM Law","Alexander Karpf"]],
-   note:"2026-05-29 ECB 발표: Petra Senkovic 법무국장 임명(현 사무국장). 10월 명단에는 아직 Zilioli로 표기"}
+   ["Legal Revision Central Banking Section",""],
+   ["Supervisory Law Division","Eleni Koupepidou"],
+   ["Supervisory Law – Banking Law","Klaus Lackhoff"],
+   ["Supervisory Law – SSM Law","Alexander Karpf"]],
+   note:"Petra Uroda Svoboda는 과장(Head of section)으로 실려 있으나 원문 표에서 담당 과가 분명하지 않음"}
  ]},
  {name:"Piero Cipollone", role:"집행이사", term:"2023-11-01 ~ 2031-10-31", units:[
   {n:"DG International & European Relations", ko:"국제·유럽관계국", t:"DG", h:"Christophe Kamps", d:["Fátima Pires"], s:[
@@ -342,18 +347,20 @@ const ECB_BOARD = [
    ["International Policy Analysis Division","Stelios Makrydakis","Ine Hilde Van Robays"],
    ["External Developments Division","Matthieu Darracq Pariès","Maria Grazia Attinasi"],
    ["ECB Representation in Washington D.C.","Rasmus Rüffer (Principal Adviser)"],
-   ["ECB Representative Office in Brussels","Boris Kisselevsky (Principal Adviser)"]]},
+   ["ECB Representative Office in Brussels","Benjamin Vonessen (Principal Adviser)"]]},
   {n:"DG Market Infrastructure & Payments", ko:"시장인프라·지급결제국", t:"DG", h:"Thomas Vlasopoulos", d:["Fiona van Echelpoel","Dimitri Pattyn"], s:[
    ["Oversight Division","Simonetta Rosati","Beata Wróbel"],
    ["Market Innovation and Integration Division","Holger Neuhaus","Karine Themejian"],
    ["Market Infrastructure Management Division","Sylvain Debeaumont","Eirini Katsalirou"],
    ["Market Infrastructure Development Division","Karen Birkel","Georgios Kalogeropoulos"],
-   ["Market Infrastructure Support Division","Francisco José Tur Hartmann"]]},
+   ["Market Infrastructure Support Division","Francisco José Tur Hartmann"],
+   ["TARGET Compliance and Risk Section","Francesco Vacirca"],
+   ["TARGET Testing and Financials Section","Robert Bashford"]]},
   {n:"Directorate Digital Euro", ko:"디지털유로실 (MIP 소속)", t:"Director", h:"Evelien Witlox", s:[
-   ["Digital Euro Service Platform Division","Maria Teresa Arráez"],
+   ["Digital Euro Service Platform Division","Maria Teresa Arráez","Andrea Pinna"],
    ["Market Roll-Out Division","Björn Hoffmeyer"],
    ["Positioning and Outreach Division","Ryan Gawn"],
-   ["Product Proposition Division","Daniel McLean"],
+   ["Product Proposition Division","","Daniel McLean"],
    ["Rulebook Division","Patrick Papsdorf"],
    ["Programme Execution Management Section","Harald Deinhammer"]]},
   {n:"Directorate Banknotes", ko:"은행권실", t:"Director", h:"Doris Schneeberger", s:[
@@ -366,7 +373,7 @@ const ECB_BOARD = [
  {name:"Myriam Moufakkir", role:"Chief Services Officer (집행이사 아님, 총재 경유 보고)", term:"", units:[
   {n:"DG Corporate Services", ko:"경영지원국", t:"DG", h:"Roberto Schiavi", s:[
    ["Directorate Finance","Anna Maria Bausback (Director)"],
-   ["Central Procurement Division","Eduard Boschner"],
+   ["Central Procurement Division","","Eduard Boschner"],
    ["Financial Accounting and Reporting Division","Juan Prieto Fernández"],
    ["Accounting Section","Heiko Nordhausen"],
    ["Financial Reporting Section","Konstantinos Apostolou"],
@@ -374,9 +381,14 @@ const ECB_BOARD = [
    ["Administrative Services Division","Alessandro Sussex"],
    ["Premises Division","Ralf Puntheller"],
    ["Security & Safety Division","Marcus Kloock"]]},
-  {n:"DG Human Resources", ko:"인사국", t:"DG", h:"Eva Murciano", s:[
-   ["Partnering and Solutions / People Services / Digitalisation & Employee Relations","Eglantine Devaux, Marco Gabrielle, Victor Lopez Velasco, Kallia Tsitsibikou, Stefanie Lawson, Natália Trindade, Frederik Malfrère, Dennis Beermann"]],
-   note:"부서별 책임자 배치는 원문 표에서 불명확해 이름만 나열"},
+  {n:"DG Human Resources", ko:"인사국", t:"DG", h:"Eva Murciano", d:["Eglantine Devaux"], s:[
+   ["Partnering and Solutions Division",""],
+   ["Business & Employee Partner Section","Marco Gabrielle"],
+   ["People Solutions Section","Victor Lopez Velasco"],
+   ["People Services Division","Natália Trindade"],
+   ["Compensation and Benefits Section","Kallia Tsitsibikou"],
+   ["Talent Management Services Section","Stefanie Lawson"],
+   ["Digitalisation & Employee Relations Division","Frederik Malfrère","Dennis Beermann"]]},
   {n:"DG Information Systems", ko:"정보시스템국", t:"DG", h:"Alain Busac", d:["Rafael Garcia Oliva","Daria Gostkowska"], s:[
    ["Data and Analytics Services","Peter Lindlacher","Antonio Morlupi"],
    ["Digital Security Services Division","Philipp Amann","Jan-Olaf Droese"],
@@ -389,14 +401,14 @@ const ECB_BOARD = [
  ]}
 ];
 
-const ECB_SSM_BOARD = "Claudia Buch (의장, Chair) · Frank Elderson (부의장) · Sharon Donnery · Pedro Machado · Patrick Montagner · Anneli Tuominen (ECB 대표). 그 밖에 각국 감독당국 대표가 참여 (2025-07 페이지 기준).";
+const ECB_SSM_BOARD = "Claudia Buch (의장, Chair) · Frank Elderson (부의장) · Sharon Donnery · Pedro Machado · Patrick Montagner · Anneli Tuominen (ECB 대표). 그 밖에 각국 감독당국 대표가 참여 (2026-12-30 확인).";
 
 const ECB_SSM = [
  {name:"Claudia Buch", role:"감독이사회 의장 · 부의장 Frank Elderson과 공동 관할", term:"2024-01-01 ~ 2028-12-31", units:[
   {n:"DG Systemic & International Banks", ko:"대형·국제은행 감독국", t:"DG", h:"Korbinian Ibel", d:["Paolo Corradino","Eleni Angelopoulou"], s:[
    ["SIB Division 1","Germar Knöchlein"],["SIB Division 2","Jekaterina Titarenko"],["SIB Division 3","Rocío Ripoll Sánchez"],
-   ["SIB Division 4","Victor Luis Guerrero Gutierrez"],["SIB Division 5","Juan Blanc"],["SIB Division 6","Thomas Gstädtner"]]},
-  {n:"DG Universal & Diversified Institutions", ko:"겸업·다각화은행 감독국", t:"DG", h:"Thijs (Matthijs Willem) van Woerden", d:["Rolf Klug","Maria da Conceição Macedo"], s:[
+   ["SIB Division 4","Victor Luis Guerrero Gutierrez"],["SIB Division 5","Juan Blanc"],["SIB Division 6","Laetitia Meneau"]]},
+  {n:"DG Universal & Diversified Institutions", ko:"겸업·다각화은행 감독국", t:"DG", h:"Thijs (Matthijs Willem) van Woerden", d:["Rolf Klug","Muriel Tiesset"], s:[
    ["UDI Division 1","Pierre Launay"],["UDI Division 2","Veerle De Vuyst"],["UDI Division 3","Stephen Woulfe"],
    ["UDI Division 4","Laurent Mercier"],["UDI Division 5","Femmie Wijbrandi"],["UDI Division 6","Damiano Guadalupi"]]},
   {n:"DG Specialised Institutions & LSIs", ko:"특수은행·덜 중요한 은행(LSI) 감독국", t:"DG", h:"Thomas Broeng Jorgensen", d:["Roberto Ugena Torrejón","Sofia Toscano Rico"], s:[
@@ -410,16 +422,17 @@ const ECB_SSM = [
    ["Integrated Tools & Remediation","Florian Narring"],
    ["Supervisory Policy","Florian Weidenholzer"],
    ["Stress Test Experts","Christoffer Kok","Styliani Riga"]]},
-  {n:"DG On-site & Internal Model Inspections", ko:"현장검사·내부모형국", t:"DG", h:"Karin Turner-Hrdlicka", d:["Muriel Tiesset","Tilo Däbritz"], s:[
+  {n:"DG On-site & Internal Model Inspections", ko:"현장검사·내부모형국", t:"DG", h:"Karin Turner-Hrdlicka", d:["Maria da Conceição Macedo","Tilo Däbritz"], s:[
    ["Financial Risk Inspections","Pietro Giammario"],
    ["Internal Model Investigations","Robert Lauter"],
-   ["Non-Financial Risk Inspections","Marco Rocco"]]},
+   ["Non-Financial Risk Inspections","Marco Rocco"],
+   ["Operations & Integration",""]]},
   {n:"DG SSM Governance & Operations", ko:"SSM 거버넌스·운영국", t:"DG", h:"Pedro Gustavo Teixeira", d:["Daniela Schackis"], s:[
    ["Authorisation","Ana Campos"],
-   ["Enforcement & Sanctions","Óscar Meléndez Huelin","Sophie Bening"],
+   ["Enforcement & Sanctions","Óscar Meléndez Huelin"],
    ["SSM Secretariat","Marie Cécile Meys"],
    ["Technology & Innovation","Lukasz Kubicki"],
-   ["Fit and Proper","—"]]},
+   ["Fit and Proper","Sophie Bening"]]},
   {n:"Directorate Supervisory Strategy & Risk", ko:"감독전략·리스크실", t:"Director", h:"Mario Quagliariello", s:[
    ["Strategic Risk & Analytics","Klaus Düllmann","Frédéric Lardo"],
    ["Supervisory Risk – Financial Risk","Thomas Prehofer","Etienne de Bridiers"],
@@ -429,9 +442,13 @@ const ECB_SSM = [
 
 const BBK_BOARD = [
  {name:"Prof. Dr. Joachim Nagel", role:"총재 (Präsident) · ECB 정책위원", term:"제1국 (Dezernat I)", units:[
-  {n:"Direktorat Vorstandsangelegenheiten und Internationales", ko:"이사회업무·국제국", t:"Leiter", h:"Marco Leppin", s:[
-   ["Abt. 11 Europa-Sekretariat und BIZ","Weißenseel"],
-   ["Abt. 12 Internationale Währungsordnung, IWF, G7, G20","Dr. Thierfelder"]]},
+  {n:"Zentralbereich IB – Vorstandsangelegenheiten und Internationales", ko:"이사회업무·국제", t:"Leiter", h:"Marco Leppin", d:["N.N."], s:[
+   ["IB 2 Europa-Sekretariat","Weißenseel"],
+   ["IB 3 Internationale Währungsordnung, IWF, G7, G20","Dr. Thierfelder"],
+   ["Koordination Auslandsvertretungen","Kilp"],
+   ["Repräsentanz New York","Keller"],
+   ["Repräsentanz Tokio","Dr. Eugen Cleveland"],
+   ["Repräsentanz Brüssel (House of the Euro)","Gold"]]},
   {n:"Zentralbereich K – Kommunikation", ko:"커뮤니케이션 (총재 대변인)", t:"Leiterin", h:"Ingrid Herden", d:["Kreutzer"], s:[
    ["K 1 Interne Kommunikation und Corporate Design","Dr. Stöß"],
    ["K 2 Presse- und Öffentlichkeitsarbeit","Peter Trautmann"],
@@ -451,7 +468,7 @@ const BBK_BOARD = [
    ["Vo 2 Öffentliche Finanzen","Wendorff"],
    ["Vo 3 Konjunktur und Wachstum","Dr. Manzke"],
    ["Vo 4 Zahlungsbilanz-, Wechselkurs- und Kapitalmarktanalyse","Dr. Keller"],
-   ["Vo 5 Internationale und europäische Wirtschaft","Dr. Hoffmann"],
+   ["Vo 5 Internationale und europäische Wirtschaft","Dr. Enders"],
    ["Stabsstelle Querschnittsaufgaben, Reden","Dr. Ried"]]}
  ]},
  {name:"Dr. Sabine Mauderer", role:"부총재 (Vizepräsidentin)", term:"제2국 (Dezernat II)", units:[
@@ -473,27 +490,7 @@ const BBK_BOARD = [
    ["ZA 5 TARGET Marktinfrastruktur-Services","Simoens"],
    ["ZA 6 Policy, Oversight und Analyse","Schmudde"]]}
  ]},
- {name:"Dr. Philipp Nimmermann", role:"이사 (2026-11 취임, Burkhard Balz 후임)", term:"제3국 (Dezernat III)", units:[
-  {n:"Zentralbereich DS – Daten und Statistik", ko:"데이터·통계 (CDO)", t:"Leiterin", h:"Gabriele Meinert", d:["Kirchner"], s:[
-   ["DS 1 Dateninfrastrukturen","Kladny"],
-   ["DS 2 Meldewesen Referenz- und Außenwirtschaftsdaten","Jünger"],
-   ["DS 3 Meldewesen Finanzwirtschaftliche Daten","Brunken"],
-   ["DS 4 Statistikerstellung","Dr. Gorenflo"],
-   ["DS 5 Außenwirtschafts- und Finanzsanktionsprüfungen","Timmermann"],
-   ["DS 6 Datenservicezentrum","Bender"]]},
-  {n:"Forschungszentrum", ko:"연구센터", t:"Leiter", h:"Prof. Dr. Falko Fecht"},
-  {n:"Zentralbereich IT – Informationstechnologie", ko:"정보기술", t:"Leiter", h:"Dr. Stefan Markscheffel", d:["Dr. Staab"], s:[
-   ["IT 1 Plattformmanagement Arbeitsplatz","Dr. Hohmann"],
-   ["IT 2 Plattformmanagement Mainframe","Stuckmann"],
-   ["IT 3 Plattformmanagement Drittprodukte","Dr. Wetzka"],
-   ["IT 4 Plattformmanagement Web","Lerch"],
-   ["IT 5 IT-Basisinfrastruktur","Meth"],
-   ["IT 6 IT-Verbundservices","Bald"],
-   ["IT 7 Explorative IT","Kegler"]]},
-  {n:"Risiko-Controlling", ko:"리스크통제", t:"Leiter", h:"Dr. Sung", s:[["Abt. 20 Quantitatives Risikomanagement und Informationssysteme","Binder"]]},
-  {n:"Nachhaltigkeit", ko:"지속가능성", t:"Leitung", h:"N.N. (공석)"}
- ]},
- {name:"Lutz Lienenkämper", role:"이사", term:"제4국 (Dezernat IV)", units:[
+ {name:"Lutz Lienenkämper", role:"이사", term:"제3국 (Dezernat III)", units:[
   {n:"Zentralbereich P – Personal", ko:"인사", t:"Leiterin", h:"Dr. Sabine Herrmann", d:["Füssel"], s:[
    ["P 1 Personalmanagement","Schilling"],
    ["P 2 Interne Personaldienste, Bezüge und Versorgung","Baumann"],
@@ -501,21 +498,26 @@ const BBK_BOARD = [
    ["P 4 Ökonomische Bildung, Employer Branding, Ausbildung","Pohl"],
    ["P 5 Personalentwicklung","Lösinger"]]},
   {n:"Compliance", ko:"준법감시 (CCO)", t:"CCO", h:"Ulrich Rilling"},
+  {n:"ZiZ – Zentrum für internationalen Zentralbankdialog", ko:"해외 중앙은행 협력", t:"Leitung", h:"Dinkelborg"},
   {n:"Zentralbereich Rv – Revision", ko:"내부감사", t:"Leiter", h:"Marcus Hornung", d:["Dr. Bodensohn"], s:[
    ["Rv 1 Revisionen I","Dr. Döhler"],
    ["Rv 2 Revisionen II","Dr. Bodensohn"],
    ["Rv 3 Grundsatz und Revisionen III","Hug"]]}
  ]},
- {name:"Michael Theurer", role:"이사", term:"제5국 (Dezernat V)", units:[
+ {name:"Michael Theurer", role:"이사", term:"제4국 (Dezernat IV)", units:[
   {n:"Generaldirektorat FA – Finanzaufsicht", ko:"금융감독", t:"Leiter", h:"Karlheinz Walch", d:["Schulz"], s:[
-   ["FA 1 Strategie, Steuerung und Kommunikation",""],["FA 2 Mikroprudenzielle Regulierung",""],["FA 3 Laufende Aufsicht National",""],
-   ["FA 4 Aufsichtliche Prüfungen",""],["FA 5 Laufende Aufsicht SI",""],["FA 6 Innovation und Evaluation",""],
-   ["FA 7 Aufsichtliche Daten und Risikoanalysen",""],["FA 8 Digitale Transformation der Aufsicht",""],
-   ["Bereichsleitungen (배치 불명확)","von Heimburg, Dr. Sattler, Dr. Albrecht, Stindt, Volk, Dr. Ahlfeld, Dr. Blochwitz, Dr. Drescher"]]},
+   ["FA 1 Strategie, Steuerung und Kommunikation","Dr. Sattler"],
+   ["FA 2 Mikroprudenzielle Regulierung","Dr. Albrecht"],
+   ["FA 3 Laufende Aufsicht National","von Heimburg"],
+   ["FA 4 Aufsichtliche Prüfungen","Stindt"],
+   ["FA 5 Laufende Aufsicht SI","Volk"],
+   ["FA 6 Innovation und Evaluation","Dr. Ahlfeld"],
+   ["FA 7 Aufsichtliche Daten und Risikoanalysen","Dr. Blochwitz"],
+   ["FA 8 Digitale Transformation der Aufsicht","Dr. Drescher"]]},
   {n:"Generaldirektorat FS – Finanzstabilität", ko:"금융안정", t:"Leiter", h:"Dr. Joerg Stephan", d:["Dr. Hubrich"], s:[
-   ["Führungsverbund","Breuer / Korbmacher / Dr. Prieto Fernandez"]]}
+   ["Führungsverbund","Breuer / Korbmacher / Dr. Prieto Fernandez / Dr. Jovanovic"]]}
  ]},
- {name:"Prof. Dr. Fritzi Köhler-Geib", role:"이사", term:"제6국 (Dezernat VI)", units:[
+ {name:"Prof. Dr. Fritzi Köhler-Geib", role:"이사", term:"제5국 (Dezernat V)", units:[
   {n:"Zentralbereich C – Controlling, Rechnungswesen, Organisation", ko:"재무통제·회계·조직", t:"Leiter", h:"Dr. Alexander Lipponer", d:["Taube"], s:[
    ["C 1 Finanzielles Controlling","Dr. Möhlen"],
    ["C 2 Rechnungswesen","Uekermann"],
@@ -528,11 +530,31 @@ const BBK_BOARD = [
    ["M 4 Eigenanlagen, Fremdmandate, Finanzmarktservices","Alander"],
    ["M 5 Marktoperative System- und Projektsteuerung","Hebendanz"]]}
  ]},
+ {name:"Dr. Philipp Nimmermann", role:"이사 (2026-11 취임, Burkhard Balz 후임)", term:"제6국 (Dezernat VI)", units:[
+  {n:"Zentralbereich DS – Daten und Statistik", ko:"데이터·통계 (CDO)", t:"Leiterin", h:"Gabriele Meinert", d:["Kirchner"], s:[
+   ["DS 1 Dateninfrastrukturen","Kladny"],
+   ["DS 2 Erhebung Referenz- und Außenwirtschaftsdaten","Jünger"],
+   ["DS 3 Meldewesen Finanzwirtschaftliche Daten","Brunken"],
+   ["DS 4 Statistikerstellung","Dr. Gorenflo"],
+   ["DS 5 Außenwirtschafts- und Finanzsanktionsprüfungen","Timmermann"],
+   ["DS 6 Datenservicezentrum","Bender"]]},
+  {n:"Forschungszentrum", ko:"연구센터", t:"Leiter", h:"Prof. Dr. Falko Fecht"},
+  {n:"Zentralbereich IT – Informationstechnologie", ko:"정보기술", t:"Leiter", h:"Dr. Stefan Markscheffel", d:["Dr. Staab"], s:[
+   ["IT 1 Plattformmanagement Arbeitsplatz","N.N."],
+   ["IT 2 Plattformmanagement Mainframe","Stuckmann"],
+   ["IT 3 Plattformmanagement Drittprodukte","Dr. Wetzka"],
+   ["IT 4 Plattformmanagement Web","Lerch"],
+   ["IT 5 IT-Basisinfrastruktur","Meth"],
+   ["IT 6 IT-Verbundservices","Bald"],
+   ["IT 7 Explorative IT","Kegler"]]},
+  {n:"Risiko-Controlling", ko:"리스크통제", t:"Leiter", h:"Dr. Sung", s:[["Abt. 20 Quantitatives Risikomanagement und Informationssysteme","Binder"]]},
+  {n:"Nachhaltigkeit", ko:"지속가능성", t:"Leitung", h:"Dr. Döhrmann"}
+ ]},
  {name:"Dr. Stephan Bredt", role:"COO (이사회 전체에 보고)", term:"2024-01-15 신설", units:[
-  {n:"Zentralbereich Ve – Verwaltung", ko:"총무", t:"Leiter", h:"Hans-Joachim Kohse", d:["Röckelein-Wolf"], s:[
+  {n:"Zentralbereich Ve – Verwaltung", ko:"총무", t:"Leiter", h:"Hans-Joachim Kohse", d:["N.N."], s:[
    ["Ve 1 Infrastruktur","Behringer"],
-   ["Ve 2 Zentrale Dienste, Umwelt und operative Sicherheit","Röckelein-Wolf"]]},
-  {n:"Zentralbereich Bm – Baumanagement", ko:"건물관리", t:"Leiterin", h:"Corina Paetsch", s:[
+   ["Ve 2 Zentrale Dienste, Umwelt und operative Sicherheit","Dr. Ruppert"]]},
+  {n:"Zentralbereich Bm – Baumanagement", ko:"건물관리", t:"Leiterin", h:"Corina Paetsch", d:["N.N."], s:[
    ["Bm 1 Baumanagement Nord, Süd, Rhein-Main","Sauer"],
    ["Bm 2 Baumanagement Campus","Möllenbrok"]]},
   {n:"Zentralbereich Be – Beschaffungen", ko:"조달", t:"Leiter", h:"Dr. Thomas Ollinger", d:["Dr. Rau"], s:[
@@ -557,7 +579,7 @@ const HV = [
 const GENERAL = [
  {t:"ECB 대표", rows:[["주소","Sonnemannstrasse 20, 60314 Frankfurt am Main"],["우편","European Central Bank, 60640 Frankfurt am Main"],["택배","Sonnemannstrasse 22, 60314 Frankfurt am Main"],["대표전화","+49 69 1344 0"],["일반문의","+49 69 1344 1300 (평일 10–12, 14–16시)"],["무료전화","+800 88 01 16 11"],["문의양식","form.ecb.europa.eu/services/rest/publicinformationrequest"]]},
  {t:"ECB 언론·기타", rows:[["언론","media@ecb.europa.eu"],["언론전화","+49 69 1344 7455 (주말·공휴일 당직 연결)"],["웹사이트","webmaster@ecb.europa.eu"],["채용","join-us@ecb.europa.eu"],["브뤼셀 사무소","brussels-office@ecb.europa.eu"],["브뤼셀 주소","Rue de la Science 37, 1040 Bruxelles"]]},
- {t:"Bundesbank 대표", rows:[["주소","Wilhelm-Epstein-Straße 14, 60431 Frankfurt am Main"],["우편","Postfach 10 06 02, 60006 Frankfurt am Main"],["대표전화","069 9566-0"],["이메일","info@bundesbank.de"],["언론","presse@bundesbank.de"],["공보·홍보 전화","069 9566-33512 (평일 8–16시)"]]}
+ {t:"Bundesbank 대표", rows:[["주소","Wilhelm-Epstein-Straße 14, 60431 Frankfurt am Main"],["우편","Postfach 10 06 02, 60006 Frankfurt am Main"],["대표전화","069 9566-0"],["이메일","info@bundesbank.de"],["언론","presse@bundesbank.de"],["언론전화","069 9566-33511"],["공보·홍보 전화","069 9566-33512 (평일 8–16시)"]]}
 ];
 
 const ECB_PRESS = [
@@ -575,14 +597,13 @@ const ECB_PRESS = [
  ["Daniel Weber","Press Officer","daniel.weber1@ecb.europa.eu","+49 69 1344 17158","+49 172 834 4539"],
  ["Esther Tejedor","Press Officer (감독 겸)","esther.tejedor@ecb.europa.eu","+49 69 1344 95596","+49 172 517 1280"],
  ["Eszter Miltényi-Torstensson","Press Officer","eszter.miltenyi-torstensson@ecb.europa.eu","+49 69 1344 8034","+49 171 769 5305"],
- ["François Peyratout","Press Officer","francois.peyratout@ecb.europa.eu","+49 69 1344 8948","+49 172 863 2119"],
- ["Georgina Garriga Sánchez","Press Officer","georgina.garriga_sanchez@ecb.europa.eu","+49 69 1344 95368","+49 152 2255 2184"],
  ["Josephine Nachtsheim","Press Officer","josephine.nachtsheim@ecb.europa.eu","+49 69 1344 1442","+49 170 662 0455"],
  ["Lena-Sophie Demuth","Press Officer","lena-sophie.demuth@ecb.europa.eu","+49 69 1344 5423","+49 162 295 2316"],
  ["Lise Handal","Press Officer (감독 겸)","lise.handal@ecb.europa.eu","+49 69 1344 17441","+49 171 177 5875"],
  ["Mila Quacquarelli","Press Officer","mila.quacquarelli@ecb.europa.eu","+49 69 1344 17472","+49 170 632 4603"],
  ["Philippe Rispal","Press Officer","philippe.rispal@ecb.europa.eu","+49 69 1344 5482","+49 175 182 6376"],
  ["Tim Breutner","Press Officer (감독)","tim.breutner@ecb.europa.eu","+49 69 1344 4463","+49 162 213 2908"],
+ ["Valentina Piana","Press Officer","valentina.piana@ecb.europa.eu","+49 69 1344 21887","+49 152 2251 3548"],
  ["William Lelieveldt","Press Officer","william.lelieveldt@ecb.europa.eu","+49 69 1344 7316","+49 170 227 9090"]
 ];
 
@@ -612,11 +633,11 @@ const BOK_OTHER = [
 // [기관, 부서, 책임자, 관련, 연락경로]
 const BOK_CP = [
  ["Bundesbank","Repräsentanz Tokio (도쿄 대표부)","Dr. Eugen Cleveland","일본·한국·호주 담당. Bank of Japan, 한국은행, RBA와의 업무 대화가 공식 소관","Bundesbank 문의 양식 (대표부 페이지 경유)"],
- ["Bundesbank","Direktorat Vorstandsangelegenheiten und Internationales","Marco Leppin","총재(Nagel) 직속 국제업무 총괄. 해외 중앙은행 고위급 교류 창구","대표 069 9566-0"],
- ["Bundesbank","Abt. 12 Internationale Währungsordnung, IWF, G7, G20","Dr. Thierfelder","IMF·G20 등 한국은행과 함께 참여하는 국제회의 실무","대표 069 9566-0"],
- ["Bundesbank","Abt. 11 Europa-Sekretariat und BIZ","Weißenseel","BIS(국제결제은행) 관련 업무","대표 069 9566-0"],
+ ["Bundesbank","Zentralbereich IB – Vorstandsangelegenheiten und Internationales","Marco Leppin","총재(Nagel) 직속 국제업무 총괄. 해외 중앙은행 고위급 교류 창구","대표 069 9566-0"],
+ ["Bundesbank","Abt. IB 3 Internationale Währungsordnung, IWF, G7, G20","Dr. Thierfelder","IMF·G20 등 한국은행과 함께 참여하는 국제회의 실무","대표 069 9566-0"],
+ ["Bundesbank","Abt. IB 2 Europa-Sekretariat","Weißenseel","유럽 업무 (2026-08 조직도까지는 BIS 업무도 함께 표기)","대표 069 9566-0"],
  ["Bundesbank","ZiZ – Zentrum für internationalen Zentralbankdialog","Dinkelborg","해외 중앙은행 대상 연수·기술협력 세미나","Bundesbank 문의 양식"],
- ["Bundesbank","Zentralbereich Vo – Abt. Vo 5 Internationale und europäische Wirtschaft","Dr. Hoffmann","아시아 포함 국제경제 분석","대표 069 9566-0"],
+ ["Bundesbank","Zentralbereich Vo – Abt. Vo 5 Internationale und europäische Wirtschaft","Dr. Enders","아시아 포함 국제경제 분석","대표 069 9566-0"],
  ["ECB","DG International & European Relations","Christophe Kamps (DG), Fátima Pires (부)","EU 밖 중앙은행과의 관계 총괄 (담당 집행이사 Piero Cipollone)","대표 +49 69 1344 0"],
  ["ECB","International Policy Analysis Division","Stelios Makrydakis (부: Ine Hilde Van Robays)","G20·IMF·FSB 등 국제 정책 공조","대표 +49 69 1344 0"],
  ["ECB","External Developments Division","Matthieu Darracq Pariès (부: Maria Grazia Attinasi)","아시아 등 역외 경제 동향 분석","대표 +49 69 1344 0"],
@@ -628,7 +649,7 @@ const BOK_SUP = [
  ["ECB","DG Specialised Institutions & LSIs","Thomas Broeng Jorgensen","독일 내 한국계 은행 법인(KEB Hana Bank (D), Shinhan Bank Europe, Woori Bank Europe, Hyundai Capital Bank Europe)처럼 덜 중요한 은행(LSI)에 대한 ECB의 간접 감독"],
  ["ECB","Institutional & Sectoral Oversight Division","Anne Fröhling","LSI 감독 총괄 (각국 감독당국 감독 활동의 점검)"],
  ["ECB","SSM Governance & Operations – Authorisation","Ana Campos","은행 인가, 지분 취득 승인 (LSI 포함)"],
- ["Bundesbank","Generaldirektorat FA – Finanzaufsicht","Karlheinz Walch","은행감독 총괄 (BaFin과 공동 감독). FA 3 Laufende Aufsicht National이 국내 LSI 상시감독 담당"],
+ ["Bundesbank","Generaldirektorat FA – Finanzaufsicht","Karlheinz Walch","은행감독 총괄 (BaFin과 공동 감독). FA 3 Laufende Aufsicht National(책임자 von Heimburg)이 국내 LSI 상시감독 담당"],
  ["Bundesbank","Hauptverwaltung in Hessen","Dr. Ulf Slopek (본부장)","프랑크푸르트 소재 은행·외국은행 지점의 지역 상시감독 (Regionalbereich Banken und Finanzaufsicht)"],
  ["Bundesbank","Zentralbereich DS – Abt. DS 5 Außenwirtschafts- und Finanzsanktionsprüfungen","Timmermann","외환·국제수지 보고, 금융제재 점검"]
 ];
@@ -636,15 +657,17 @@ const BOK_SUP = [
 const SOURCES = [
  ["한국은행 조직도 – 국외사무소","https://www.bok.or.kr/portal/main/contents.do?menuNo=201697"],
  ["Bundesbank Repräsentanzen und Repräsentanten","https://www.bundesbank.de/de/bundesbank/internationaler-zentralbankdialog/repraesentanzen/repraesentanzen-und-repraesentanten-742826"],
- ["ECB List of managers (2026-10-01)","https://www.ecb.europa.eu/ecb/pdf/orga/ecb.ECB_managers.en.pdf"],
+ ["ECB List of managers (2026-12-01)","https://www.ecb.europa.eu/ecb/pdf/orga/ecb.ECB_managers.en.pdf"],
  ["ECB Executive Board 업무분장 (2026-06)","https://www.ecb.europa.eu/ecb/pdf/orga/ecb.EB_responsibilities.en.pdf"],
+ ["ECB 보도자료 – 라가르드 총재 퇴임 (2026-10-29)","https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261029~abbb6dc64b.en.html"],
+ ["EU 이사회 – 총재·집행이사 임명 (2026-12-16)","https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/pablo-hernandez-de-cos-appointed-president-of-the-european-central-bank/"],
  ["ECB 조직도 페이지","https://www.ecb.europa.eu/ecb/orga/orgachart/html/index.en.html"],
  ["ECB 언론 연락처","https://www.ecb.europa.eu/press/contacts/html/index.en.html"],
  ["ECB 은행감독 언론 연락처","https://www.bankingsupervision.europa.eu/press/contacts/html/index.en.html"],
  ["ECB 감독이사회","https://www.bankingsupervision.europa.eu/organisation/whoiswho/supervisoryboard/html/index.en.html"],
  ["ECB 연락처·주소","https://www.ecb.europa.eu/home/contacts/html/index.en.html"],
  ["Bundesbank Vorstand","https://www.bundesbank.de/de/bundesbank/organisation/vorstand"],
- ["Bundesbank Organisationsplan der Zentrale (2026-08-01)","https://www.bundesbank.de/resource/blob/604160/695bf2dd308c623a91eb61f14289463e/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf"],
+ ["Bundesbank Organisationsplan der Zentrale (2026-11-17)","https://www.bundesbank.de/resource/blob/604160/762fe843976a7996ee497e961b9efe07/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf"],
  ["Bundesbank COO und Bereiche","https://www.bundesbank.de/de/bundesbank/organisation/coo-und-bereiche"],
  ["Bundesbank Pressekontakt","https://www.bundesbank.de/de/presse/pressekontakt"],
  ["Bundesbank Hauptverwaltungen","https://www.bundesbank.de/de/bundesbank/organisation"]
@@ -677,7 +700,7 @@ document.getElementById("bbk-board").innerHTML = boardHTML(BBK_BOARD);
 // quick phone strip at the top of each institution tab; tel: links so phones can dial directly
 const QUICK = {
  "ecb-quick":[["대표","+49 69 1344 0"],["일반문의 (평일 10–12, 14–16시)","+49 69 1344 1300"],["언론","+49 69 1344 7455"]],
- "bbk-quick":[["대표","069 9566-0"],["공보·홍보 (평일 8–16시)","069 9566-33512"],["언론","presse@bundesbank.de"]]
+ "bbk-quick":[["대표","069 9566-0"],["공보·홍보 (평일 8–16시)","069 9566-33512"],["언론","069 9566-33511"]]
 };
 const telHref = v => "tel:" + (v.startsWith("0") ? "+49" + v.slice(1) : v).replace(/[^\d+]/g,"");
 Object.entries(QUICK).forEach(([id, rows]) => {
